@@ -1,0 +1,34 @@
+{
+  "name": "workflow-devexpress-testcafe-programmatic-test-execution",
+  "version": "1.0.0",
+  "description": "Programmatic TestCafe test execution via Node.js API with configurable runner, browser selection, and result processing",
+  "main": "src/runner/run-tests.js",
+  "scripts": {
+    "test": "node scripts/run-tests.js",
+    "test:headless": "node scripts/run-tests.js --browsers chrome:headless",
+    "test:multiple": "node scripts/run-tests.js --browsers chrome:headless,firefox:headless",
+    "test:concurrent": "node scripts/run-tests.js --browsers chrome:headless --concurrency 3",
+    "test:filter": "node scripts/run-tests.js --browsers chrome:headless --filter-fixture Basic",
+    "test:custom-report": "node scripts/run-tests.js --browsers chrome:headless --reporter json --reporter-output reports/results.json",
+    "example:basic": "node examples/basic-run.js",
+    "example:advanced": "node examples/advanced-run.js",
+    "example:multi-browser": "node examples/multi-browser-run.js"
+  },
+  "keywords": [
+    "testcafe",
+    "e2e",
+    "testing",
+    "browser-testing",
+    "programmatic",
+    "automation",
+    "devexpress"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "testcafe": "^3.0.0"
+  },
+  "devDependencies": {},
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
